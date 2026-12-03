@@ -216,3 +216,4 @@ $("csv").onclick=()=>{const f=$("af").value,d=rows.filter(x=>!f||x.materia===f);
  const t="\ufeff"+[H.map(q).join(",")].concat(d.map(x=>K.map(k=>q(x[k])).join(","))).join("\n");
  const a=el("a",{href:URL.createObjectURL(new Blob([t],{type:"text/csv"})),download:"respuestas_materias.csv"});a.click()};
 </script></main></body></html>
+
